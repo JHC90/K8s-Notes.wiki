@@ -1,0 +1,1 @@
+Orchestration is the automated configuration, coordination, and management of computer systems and software.[1] 
